@@ -203,7 +203,6 @@ Molecular-Solubility-Prediction/
 ├── 📓 Molecular_Solubility_Prediction.ipynb
 ├── 📄 delaney_solubility_with_descriptors.csv
 ├── 📄 README.md
-└── 📄 requirements.txt
 ```
 
 > File names can be changed according to the actual files in your repository.
@@ -215,22 +214,19 @@ Molecular-Solubility-Prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Molecular-Solubility-Prediction.git
+[git clone https://github.com/YOUR_USERNAME/Molecular-Solubility-Prediction.git](https://github.com/Rohit30526/ML-regression-project.git)
 ```
 
-### 2. Navigate to the Project
+### 2. Install Dependencies
 
 ```bash
-cd Molecular-Solubility-Prediction
+pip install -r matplotlib
+pip install pandas
+pip install NumPy
+pip install scikit-learn
 ```
 
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the Notebook
+### 3. Run the Notebook
 
 Open the notebook using:
 
@@ -260,12 +256,11 @@ jupyter
 
 The project compares the performance of Linear Regression and Random Forest Regression based on their evaluation metrics.
 
-| Model | MSE | RMSE | R² Score |
-|---|---:|---:|---:|
-| Linear Regression | — | — | — |
-| Random Forest Regressor | — | — | — |
+| Model | Train MSE | Train R2 | Test MSE | Test R2 |
+|---|---:|---:|---:| ---:|
+| Linear Regression | 1.007536 | 0.764505 | 1.020695 | 0.789162 |
+| Random Forest Regressor | 1.028228 | 0.759669 | 1.407688 | 0.709223 |
 
-> **Note:** Replace the `—` values with the actual results from your notebook.
 
 The model with the lower RMSE/MSE and higher R² score provides better predictive performance on the test dataset.
 
